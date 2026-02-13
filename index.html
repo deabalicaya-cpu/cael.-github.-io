@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Zin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #8a63d2; /* soft violet */
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 700px;
+      background: rgba(255,255,255,0.05);
+      padding: 40px 35px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+      line-height: 1.8;
+      text-align: left;
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      color: #ffe6f0;
+      font-weight: normal;
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      margin-bottom: 18px;
+      color: #fff8ff;
+    }
+
+    .signature {
+      margin-top: 40px;
+      text-align: right;
+      font-style: italic;
+      color: #ffb6c1;
+      position: relative;
+    }
+
+    /* flying kiss GIF */
+    .kiss {
+      position: absolute;
+      width: 50px;
+      bottom: -30px;
+      right: 0;
+      animation: kissFly 2.5s infinite alternate ease-in-out;
+      pointer-events: none;
+    }
+
+    @keyframes kissFly {
+      0% { transform: translateY(0) translateX(0) rotate(0deg); opacity: 1; }
+      50% { transform: translateY(-20px) translateX(-15px) rotate(-10deg); opacity: 0.8; }
+      100% { transform: translateY(-40px) translateX(-30px) rotate(-20deg); opacity: 0; }
+    }
+
+    /* floating hearts */
+    .heart {
+      position: absolute;
+      font-size: 1.5em;
+      color: #ffb6c1;
+      animation: floatHeart 5s linear infinite;
+    }
+
+    @keyframes floatHeart {
+      0% { transform: translateY(0) translateX(0); opacity: 0;}
+      10% { opacity: 1; }
+      50% { transform: translateY(-150px) translateX(20px); opacity: 0.6;}
+      100% { transform: translateY(-300px) translateX(-20px); opacity: 0;}
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        padding: 30px 20px;
+      }
+      .kiss {
+        width: 40px;
+      }
+      .heart {
+        font-size: 1.2em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- floating hearts -->
+  <div class="heart" style="left: 20%;">❤️</div>
+  <div class="heart" style="left: 50%; animation-delay: 1s;">💖</div>
+  <div class="heart" style="left: 70%; animation-delay: 2s;">💕</div>
+  <div class="heart" style="left: 30%; animation-delay: 3s;">💜</div>
+  <div class="heart" style="left: 60%; animation-delay: 4s;">💗</div>
+
+  <div class="container">
+    <h1>Hi Zin,</h1>
+
+    <p>i’ve been meaning to say this for a while, and i think it’s the right time… i just want you to know how much i appreciate you. not because of anything you do for me, or anything you say, or even how we interact sometimes… but for simply being you. for existing the way you do, for letting me be part of your world, even in small ways.</p>
+
+    <p>sometimes i think about how lucky i am to know you. even though we’ve called at night a few times, we never really opened our mics, and honestly… i haven’t heard your voice for almost two months. it’s strange, because even without hearing it, i still feel connected to you. that’s how much your presence matters — even the smallest moments with you leave an impression.</p>
+
+    <p>like when we play online games together — i know i sometimes make you mad kapag minsan ang galing ko mag laro tas madalas ang bobo ko sa laro HAHAHAHAHAHAHAHAHAHA — but even then, i treasure those moments. they make me laugh, and honestly, i love that we can just be ourselves around each other, silly or competitive or however we feel.</p>
+
+    <p>and then there’s our late-night goodnights… even when the conversation stretches into the early hours, kahit may isa sa atin na kailangan nang mag-offline para matulog, we never let the other go without a proper goodnight. those little rituals make me feel close to you, even when distance or time tries to separate us.</p>
+
+    <p>every day i catch myself wanting to know you more. your thoughts, the way you see the world, what makes you laugh or smile, even what worries you. i find myself remembering little things you’ve shared, and i realize how grateful i am that you trust me with them, even in small pieces.</p>
+
+    <p>i want you to know that i notice the effort you put into your days, even the little things you might not think i see. i see how you try, how you keep going, even when it’s hard. and i hope you know that it doesn’t go unnoticed — i genuinely value every part of you.</p>
+
+    <p>this isn’t meant to pressure you or expect anything from you. i just want you to feel appreciated, and to know that there’s someone who’s grateful for you every single day. i hope we can keep discovering more about each other, little by little, day by day, in our own pace and way.</p>
+
+    <p>thank you for letting me know you, zin. truly. and i hope i get to know more of you in the days ahead — your heart, your thoughts, your laughter, and maybe one day, your voice too.</p>
+
+    <div class="signature">
+      – cael
+      <img class="kiss" src="https://i.imgur.com/8k5n1Kh.gif" alt="flying kiss">
+    </div>
+
+  </div>
+</body>
+</html>
